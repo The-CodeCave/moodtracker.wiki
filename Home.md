@@ -6,3 +6,6 @@ Welcome! This flutter application is used to track your mood and relate it to a 
 - Figma
 - Flutter
   - Firebase
+
+## Firebase
+The firebase project can be found [here](https://console.firebase.google.com/u/0/project/moodtracker-e0978)
