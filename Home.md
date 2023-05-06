@@ -16,6 +16,7 @@ The app will be automatically build and deployed when a pull request into main g
 
 ## Contribute ##
 Please follow the code conventions, when contributing:
-- Max. 100 lines of code per file
-- Use '' for strings
+- DO NOT use files which exceed 100 lines of code (in content, braces are ok)
+- DO NOT use "" for strings unless you explicitly want to avoid escape chars
+- DO NOT use magic numbers nor strings
  
