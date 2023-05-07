@@ -16,6 +16,7 @@ The app will be automatically build and deployed when a pull request into main g
 
 ## Contribute ##
 Please follow the code conventions, when contributing:
+
 **DO's**
 - DO use hooks for simple business logic which is used in a single file
 - DO use blocs for complex business logic or business logic required in multiple files
